@@ -1,0 +1,23 @@
+# --- core ---
+pydantic>=2.7
+requests>=2.31
+pandas>=2.0
+python-dotenv>=1.0
+
+# --- LLM classification + judge ---
+openai>=1.40   # needs >=1.40 for `.beta.chat.completions.parse()` structured outputs
+
+# --- benchmark metrics ---
+jiwer>=3.0
+
+# --- ASR backends ---
+faster-whisper>=1.0
+transformers>=4.40   # needed for MMS adapter API (set_target_lang / load_adapter)
+torch>=2.1
+torchaudio>=2.1
+
+# --- demo UI ---
+gradio>=4.30
+
+# --- testing ---
+pytest>=8.0
